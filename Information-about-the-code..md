@@ -5,3 +5,11 @@ A:Because at the beginning, the app tries to access an update server. That lag i
 Q:Why did the app now get an Clock at the bottom?
 
 A:I was away so I couldn't develop the app.
+
+Q:When are you going to add more content?
+
+A:I hope sometime lol.
+
+Q:Can you tease something?
+
+A:iCloAccount is coming back lol.
