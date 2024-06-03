@@ -2,6 +2,6 @@
 
 This is where I explain everything about iCloOS
 
-## When are yout going to update the webpage?
+## When are you going to update the webpage?
 
 I hope to. 
