@@ -1,7 +1,2 @@
-# Welcome to the iCloOS wiki
-
-This is where I explain everything about iCloOS
-
-## When are you going to update the webpage?
-
-I hope to. 
+# Welcome to the ui.main wiki
+This wiki will explain every feature about ui.main
