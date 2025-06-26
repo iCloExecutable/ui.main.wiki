@@ -1,3 +1,8 @@
+# Information
+> ❌  = not added or milestone not reached yet
+
+> ✔️  = added
+
 # v1.20xx
 > Make detailed file browser.
 
