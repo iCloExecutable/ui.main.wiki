@@ -12,6 +12,8 @@
 > .Net errors not making the app start, updater detecting the update while being the latest version
 # ui.main v1.1923
 > Updater detecting an update while being the latest version.
+# ui.main v1.2000
+> Nothing yet.
 
 # Manual fixes
 ## ui.main v1.1923
