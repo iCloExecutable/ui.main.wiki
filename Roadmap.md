@@ -3,7 +3,7 @@
 
 > ✔️  = added
 
-# v1.20xx
+# v1.2000
 > Make detailed file browser. ✔️
 
 > Fix manual update bug
