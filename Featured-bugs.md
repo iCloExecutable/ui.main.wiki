@@ -13,7 +13,7 @@
 # ui.main v1.1923
 > Updater detecting an update while being the latest version.
 # ui.main v1.2000
-> Nothing yet.
+> Broken updater...
 
 # Manual fixes
 ## ui.main v1.1923
