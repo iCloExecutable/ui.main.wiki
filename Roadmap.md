@@ -3,13 +3,13 @@
 
 > ✔️  = added
 
-# v1.2000
-> Make detailed file browser. ✔️
-
-> Fix manual update bug. ✔️
-# v1.21xx
+# v1.2111
 > Upload source code. ✔️
 
 > Fix readme.md. ✔️
 
-> Release v1.21xx. ❌
+> Release v1.21xx. ✔️
+
+# v1.22xx
+> TBD
+
