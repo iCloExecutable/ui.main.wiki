@@ -1,6 +1,4 @@
-# API errors 
 
-> My bad. Accidentally deleted the dns record. Will be back
 
 # Browser warning
 
