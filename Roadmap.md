@@ -8,7 +8,8 @@
 
 > Fix manual update bug. ✔️
 # v1.21xx
-> Upload source code
+> Upload source code. ✔️
 
-> Fix readme.md
+> Fix readme.md. ✔️
 
+> Release v1.21xx. ❌
