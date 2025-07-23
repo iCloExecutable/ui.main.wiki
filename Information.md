@@ -1,3 +1,7 @@
+# API errors 
+
+> My bad. Accidentally deleted the dns record. Will be back
+
 # Browser warning
 
 > When using the browser on v0.1567 - x , there is a warning about TreCore 2.5. This warning is about the usage of TreCore, which is still based on the older IE12 base.
