@@ -10,6 +10,6 @@
 
 > Release v1.21xx. ✔️
 
-# v1.22xx
+# v1.2222
 > Update the browser. ✔️
 
