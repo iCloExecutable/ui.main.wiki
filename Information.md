@@ -2,7 +2,7 @@
 
 # Browser warning
 
-> When using the browser on v0.1567 - x , there is a warning about TreCore 2.5. This warning is about the usage of TreCore, which is still based on the older IE12 base.
+> When using the browser on v0.1567 - v1.2111 , there is a warning about TreCore 2.5. This warning is about the usage of TreCore 2.5, which is still based on the older IE12 base.
 
 ## Compatibility warning
 
