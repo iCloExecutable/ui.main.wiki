@@ -11,5 +11,5 @@
 > Release v1.21xx. ✔️
 
 # v1.22xx
-> TBD
+> Update the browser. ✔️
 
